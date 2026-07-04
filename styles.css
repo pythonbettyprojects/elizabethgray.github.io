@@ -14,7 +14,7 @@ body {
   font-family: 'Trebuchet MS', serif;
   color: #3A4F66;
   background-color: aliceblue;
-  padding: 4rem;
+  padding: 10rem;
 }
 
 h1 {
@@ -23,8 +23,6 @@ h1 {
 
 header {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: (1fr 1fr 1fr);
 }
 
 header p {
@@ -33,4 +31,9 @@ header p {
 
 img {
   width: 30%;
+}
+
+main {
+  grid-template-columns: 1fr 1fr;
+  margin: 10rem;
 }
