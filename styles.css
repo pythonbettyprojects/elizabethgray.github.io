@@ -1,3 +1,25 @@
+*,
+::before,
+::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
 body {
-  font-family: verdana;
+  font-family: 'Trebuchet MS', serif;
+  color: black;
+  background-color: aliceblue;
+}
+
+h1 {
+  font-size: 5rem;
+}
+
+header p {
+  font-size: 3rem;
 }
