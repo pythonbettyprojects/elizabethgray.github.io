@@ -23,3 +23,7 @@ h1 {
 header p {
   font-size: 3rem;
 }
+
+img {
+  width: 30%;
+}
