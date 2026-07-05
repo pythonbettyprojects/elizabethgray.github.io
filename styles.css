@@ -14,8 +14,7 @@ body {
   font-family: 'Courier', sans-serif;
   color: #3A4F66;
   background-color: aliceblue;
-  padding: 10rem;
-  margin: 40px;
+  margin: 4rem;
 }
 
 h1 {
@@ -30,16 +29,31 @@ header p {
   display: grid;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: 1fr 1fr;
-  margin: 20rem;
+  gap: 4rem;
   grid-template-areas: 
-    "music"
-    "code";
+    "music code"
+    "music-content code-content";
 }
 
-.music, .code {
+.music {
+  grid-area: music; 
   display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
 
-.music-item, .code-item {
+.code {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  grid-area: code;
+}
+
+.music-item {
   display: block;
+  grid-area: music-item;
+}
+.code-item {
+  display: block;
+  grid-area: code-item;
 }
