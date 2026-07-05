@@ -11,29 +11,35 @@ html {
 }
 
 body {
-  font-family: 'Trebuchet MS', serif;
+  font-family: 'Courier', sans-serif;
   color: #3A4F66;
   background-color: aliceblue;
   padding: 10rem;
+  margin: 40px;
 }
 
 h1 {
   font-size: 5rem;
 }
 
-header {
-  display: grid;
-}
-
 header p {
   font-size: 3rem;
 }
 
-img {
-  width: 30%;
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  margin: 20rem;
+  grid-template-areas: 
+    "music"
+    "code";
 }
 
-main {
-  grid-template-columns: 1fr 1fr;
-  margin: 10rem;
+.music, .code {
+  display: flex;
+}
+
+.music-item, .code-item {
+  display: block;
 }
