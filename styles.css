@@ -11,32 +11,24 @@ html {
 }
 
 body {
-  font-family: 'Courier', sans-serif;
-  color: #3A4F66;
+  font-family: "Trebuchet MS", sans-serif;
+  color: #3a4f66;
   background-color: aliceblue;
-  margin: 4rem;
+  margin: 7rem 10rem;
 }
 
-h1 {
-  font-size: 5rem;
-}
-
-header p {
-  font-size: 3rem;
-}
-
-.content {
+main {
   display: grid;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: 1fr 1fr;
-  gap: 4rem;
-  grid-template-areas: 
+  gap: 2rem;
+  grid-template-areas:
     "music code"
     "music-content code-content";
 }
 
 .music {
-  grid-area: music; 
+  grid-area: music;
   display: flex;
   flex-direction: column;
   gap: 2rem;
@@ -49,11 +41,57 @@ header p {
   grid-area: code;
 }
 
-.music-item {
-  display: block;
-  grid-area: music-item;
+header {
+  margin-bottom: 7rem;
 }
-.code-item {
-  display: block;
-  grid-area: code-item;
+
+h1 {
+  font-size: 5rem;
+}
+
+h2 {
+  font-size: 4rem;
+  text-align: center;
+  padding: 2rem;
+  border: 2px solid #3a4f66;
+  margin-bottom: 1rem;
+}
+
+.item-title {
+  height: 5rem;
+}
+
+h3 {
+  font-size: 2.5rem;
+  color: aliceblue;
+  background-image: linear-gradient(to right, #3a4f66, #3a4f6690);
+  padding: 1.5rem;
+  margin: 2rem 0;
+}
+
+h4 {
+  font-size: 2rem;
+  padding: 2rem;
+}
+
+.musical p,
+.code p {
+  font-size: 2rem;
+  padding: 2rem 0 0 2rem;
+  font-family: "Courier", serif;
+  color: #951a2f;
+}
+
+header p {
+  font-size: 3rem;
+}
+
+.socials {
+  margin: 1.5rem auto;
+  text-align: center;
+}
+
+.socials img {
+  width: 4rem;
+  margin: 1.5rem;
 }
