@@ -96,6 +96,12 @@ header p {
   aspect-ratio: 16 / 9; 
 }
 
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 .socials img {
   width: 4rem;
   margin: 1.5rem;
