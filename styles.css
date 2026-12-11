@@ -17,30 +17,6 @@ body {
   margin: 7rem 10rem;
 }
 
-main {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
-  gap: 2rem;
-  grid-template-areas:
-    "music code"
-    "music-content code-content";
-}
-
-.music {
-  grid-area: music;
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-}
-
-.code {
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-  grid-area: code;
-}
-
 header {
   margin-bottom: 7rem;
 }
